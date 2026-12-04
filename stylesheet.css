@@ -76,6 +76,16 @@ section { margin-top: 56px; scroll-margin-top: 64px; }
 .q-next { font-family: var(--sans); font-size: 12.5px; color: var(--ink2); margin: 0 0 12px; }
 .q-links { font-family: var(--sans); font-size: 13px; margin: auto 0 0; }
 
+/* ---------- selected highlights ---------- */
+.highlights { list-style: none; margin: 0; padding: 0; }
+.highlights li { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: 6px 20px; padding: 12px 0; border-bottom: 1px solid var(--rule); }
+.highlights li:first-child { padding-top: 0; }
+.highlights li:last-child { padding-bottom: 0; border-bottom: 0; }
+.highlights time { font-family: var(--sans); font-size: .875rem; color: var(--ink2); padding-top: 2px; }
+.highlights h3 { font-size: 1rem; line-height: 1.5; margin: 0 0 3px; }
+.highlights p { font-size: 1rem; margin: 0; }
+.highlights a:focus-visible, .recognition a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; border-radius: 2px; text-decoration: underline; }
+
 /* ---------- blog ---------- */
 .post { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 24px; align-items: center; border: 1px solid var(--rule); border-radius: 12px; padding: 16px; color: inherit; transition: border-color .15s; }
 .post:hover { border-color: var(--axis); text-decoration: none; }
@@ -109,6 +119,7 @@ h2 + .note { font-size: 13px; color: var(--muted); margin: -8px 0 16px; }
 .award { color: var(--award); background: var(--award-bg); border-radius: 999px; padding: 1px 10px; font-weight: 500; }
 .tag { font-size: 12px; font-weight: 500; }
 .tag::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: currentColor; margin-right: 5px; vertical-align: 1px; }
+.recognition { font-family: var(--sans); font-size: .875rem; margin: 0 0 6px; }
 details.abstract > summary { cursor: pointer; color: var(--link); font-size: 13.5px; font-weight: 500; list-style: none; display: inline-block; }
 details.abstract > summary::-webkit-details-marker { display: none; }
 details.abstract > summary::before { content: "\25B8\00a0"; }
@@ -137,6 +148,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--rule)
   .hero { grid-template-columns: 1fr; gap: 20px; margin-top: 28px; }
   .portrait { order: -1; width: 150px; }
   .questions, .two { grid-template-columns: 1fr; }
+  .highlights li { grid-template-columns: 1fr; gap: 4px; }
   .two { gap: 36px; }
   .post { grid-template-columns: 1fr; gap: 14px; }
   .pub { grid-template-columns: 1fr; gap: 12px; }
